@@ -1,4 +1,3 @@
-// components/WorkflowEditor.js
 "use client";
 
 import ReactFlow from 'reactflow';
@@ -7,7 +6,7 @@ import 'reactflow/dist/style.css';
 const initialNodes = [
   {
     id: '1',
-    type: 'input', // Tipe bawaan React Flow untuk node awal
+    type: 'input', 
     data: { label: 'Trigger: Order Masuk' },
     position: { x: 100, y: 5 },
     className: 'bg-green-100 border-green-500 text-green-800 font-bold p-4 rounded shadow-md',
@@ -46,7 +45,6 @@ export default function WorkflowEditor() {
         </nav>
       </aside>
 
-      {/* 2. CANVAS AREA (TENGAH) */}
       <main className="flex-1 relative">
         <header className="absolute top-0 w-full p-4 flex justify-between items-center z-10">
           <h2 className="text-lg font-medium text-gray-700">Otomasi Notifikasi Stok</h2>
@@ -56,7 +54,6 @@ export default function WorkflowEditor() {
           </div>
         </header>
         
-        {/* Tempat React Flow Berada */}
         <div className="h-full w-full">
            <ReactFlow
            className='text-black'
