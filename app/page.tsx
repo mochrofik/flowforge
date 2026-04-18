@@ -2,6 +2,7 @@
 
 import { useState } from 'react';
 import { useRouter } from 'next/navigation';
+import Link from 'next/link';
 
 export default function LoginPage() {
     const [email, setEmail] = useState('');
@@ -70,6 +71,13 @@ export default function LoginPage() {
                         Sign In
                     </button>
                 </form>
+
+                <Link
+                  href={"/register"}
+                
+                >
+                  <span className='text-blue-600'>Register</span>
+                   </Link>
             </div>
         </div>
     );
